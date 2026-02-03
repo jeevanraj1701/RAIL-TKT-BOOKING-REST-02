@@ -1,0 +1,9 @@
+{
+    "fname":"John",
+    "lname":"son",
+    "from":"NY",
+    "to":"Mumbai",
+    "doj":"31/12/2026",
+    "trainNum":"MY1071"
+
+}
